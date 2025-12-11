@@ -23,7 +23,6 @@ const uploadOnCloudinary = async (localFilePath) => {
     }
 
     return response;
-
   } catch (error) {
     console.error("Cloudinary upload failed:", error);
 
